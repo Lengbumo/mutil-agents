@@ -1,0 +1,18 @@
+# Multi-Agent Collaboration System Dependencies
+
+# Core
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# LLM Integration
+langchain>=0.1.0
+langchain-openai>=0.0.5
+openai>=1.0.0
+
+# Async Support
+asyncio
+aiohttp>=3.9.0
+
+# Utilities
+pyyaml>=6.0
+rich>=13.0.0
